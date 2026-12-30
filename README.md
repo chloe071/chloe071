@@ -17,7 +17,7 @@ An incident-response simulation app with lead, analyst, and observer roles, real
 A Flask vault that encrypts saved passwords with AES-256-GCM using a PBKDF2-derived key, with TOTP two-factor authentication, rate limiting, CSRF protection, and a strict Content-Security-Policy.
 
 ### [AI Network Anomaly Detector](https://github.com/chloe071/ai-network-anomaly-detector)
-A SOC-style dashboard that scores simulated network flows with an Isolation Forest model trained on the NSL-KDD dataset, with CSV upload and a JSON API.
+A SOC-style dashboard that scores simulated network flows with an Isolation Forest model trained on simulated traffic, with CSV upload and a JSON API.
 
 ## Other Work
 
